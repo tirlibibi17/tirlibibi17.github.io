@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tirlibibi17 - small Windows tools</title>
+<meta name="description" content="Small open source Windows tools by tirlibibi17: Replicon Export, Desk Clock and QuickSwitch.">
+<style>
+  :root { color-scheme: light dark; --fg: #1d1d1f; --muted: #5f6368; --bg: #ffffff; --card: #f5f5f7; --link: #0b57d0; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #e8e8ea; --muted: #a0a4a8; --bg: #161618; --card: #232326; --link: #8ab4f8; } }
+  body { margin: 0; font: 16px/1.55 "Segoe UI", system-ui, sans-serif; color: var(--fg); background: var(--bg); }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 60px; }
+  h1 { font-size: 1.8rem; margin: 0 0 4px; }
+  h2 { font-size: 1.3rem; margin: 40px 0 12px; }
+  h3 { font-size: 1.05rem; margin: 20px 0 6px; }
+  p.lead { color: var(--muted); margin: 0 0 24px; }
+  a { color: var(--link); }
+  .card { background: var(--card); border-radius: 10px; padding: 14px 18px; margin: 12px 0; }
+  .card h3 { margin: 0 0 4px; }
+  .card p { margin: 0 0 6px; }
+  .links a { margin-right: 14px; }
+  ul { padding-left: 22px; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>tirlibibi17</h1>
+<p class="lead">Small open source tools for Windows, released under the MIT license.</p>
+
+<h2>Projects</h2>
+
+<div class="card">
+  <h3>Replicon Export</h3>
+  <p>Exports Replicon timesheet reports to CSV and Excel, inside a window with an embedded browser.</p>
+  <p class="links"><a href="https://github.com/tirlibibi17/replicon-export">Source</a><a href="https://github.com/tirlibibi17/replicon-export/releases/latest">Download</a><a href="#code-signing-policy">Code signing policy</a></p>
+</div>
+
+<div class="card">
+  <h3>Desk Clock</h3>
+  <p>An analog, digital or LED desktop clock that stays on top of other windows and lets mouse clicks pass through.</p>
+  <p class="links"><a href="https://github.com/tirlibibi17/desk-clock">Source</a><a href="https://github.com/tirlibibi17/desk-clock/releases/latest">Download</a><a href="#code-signing-policy">Code signing policy</a></p>
+</div>
+
+<div class="card">
+  <h3>QuickSwitch</h3>
+  <p>Jumps Windows Open and Save dialogs to the folders already open in File Explorer.</p>
+  <p class="links"><a href="https://github.com/tirlibibi17/quickswitch-py">Source</a><a href="https://github.com/tirlibibi17/quickswitch-py/releases/latest">Download</a><a href="#code-signing-policy">Code signing policy</a></p>
+</div>
+
+<h2 id="code-signing-policy">Code signing policy</h2>
+
+<p>Free code signing provided by <a href="https://signpath.io">SignPath.io</a>, certificate by <a href="https://signpath.org">SignPath Foundation</a>.</p>
+
+<p>This policy covers the Windows release files of the three projects above: the program executables, the installers and the portable archives published on their GitHub release pages.</p>
+
+<h3>How releases are built and signed</h3>
+<ul>
+  <li>Every signed file is built by GitHub Actions from the public source repository. No file built on a personal computer is signed.</li>
+  <li>Each signing request is approved by hand before the file is signed.</li>
+  <li>Each release also publishes a <code>SHA256SUMS.txt</code> file, so that downloads can be checked.</li>
+  <li>Third-party components bundled in the releases (Python, Playwright, pywebview, pythonnet and others) are signed only as part of the package. They remain the work of their own authors.</li>
+</ul>
+
+<h3>Team roles</h3>
+<ul>
+  <li>Committers and reviewers: <a href="https://github.com/tirlibibi17">tirlibibi17</a></li>
+  <li>Approvers: <a href="https://github.com/tirlibibi17">tirlibibi17</a></li>
+</ul>
+<p>The projects have a single maintainer. Changes from anyone else arrive as pull requests, and the maintainer reviews each one before it is merged.</p>
+
+<h3>Privacy policy</h3>
+<p>These programs do not collect or send personal data. They connect to other systems only in the cases below.</p>
+<ul>
+  <li><strong>Update check (all three programs).</strong> Once a day, and when you choose "Check for updates", the program asks github.com whether a newer release exists. If you agree to update, it downloads the installer from github.com. The request carries no personal data. GitHub's own handling of requests is described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</li>
+  <li><strong>Replicon Export only.</strong> The program opens the Replicon site that you configure and signs in with your own account, as a browser would. It may also read your team list from your organization's directory. The data stays on your computer, in the files you export. Replicon's handling of your data is covered by your organization's agreement with Replicon.</li>
+</ul>
+
+<footer>
+  <p>Maintained by <a href="https://github.com/tirlibibi17">tirlibibi17</a>. Source of this page: <a href="https://github.com/tirlibibi17/tirlibibi17.github.io">tirlibibi17.github.io</a>.</p>
+</footer>
+
+</main>
+</body>
+</html>
